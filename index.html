@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, 
+                       initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="progress-image">
+        <img id="progress-img" src="plant-shoot.png" alt="progress image">
+    </div>
+    <h1>
+        pomodoro timer
+    </h1>
+    <p>
+        focus time!
+    <div class="main">
+        <div id="timer">25:00
+        </div>
+        <div class="control-buttons">
+            <button id="pauseResumeBtn">start</button>
+            <button id="restartBtn">restart</button>
+            <button id="setTimeBtn">customise timer</button>
+        </div>
+        <div id="customTimeContainer" style="display: none; margin-top: 10px;">
+            <input type="number" id="customTimeInput" placeholder="Type in your chosen time" min="1">
+        </div>
+    </div>
+    <br>
+    <br>
+    <div>
+        <div>
+            <h2>to do:</h2>
+        </div>
+        <div id="todo-form">
+            <input type="text" class="input-item" name="input_box" id="input-box" placeholder="add new task..." />
+    
+            <!-- add button -->
+            <button id="input-button" onclick="addTask()">Add</button>
+        </div>
+        <ul id="list-container"></ul>
+        <hr />
+        <!-- task list counter -->
+        <div class="counter-container">
+            <div id="task-counters">
+                Completed: <span id="completed-counter">0</span> | Uncompleted:
+                <span id="uncompleted-counter">0</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
